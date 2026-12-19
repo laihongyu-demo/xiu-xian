@@ -73,3 +73,6 @@ $RECYCLE.BIN/
 ~$*.xlsx
 ~$*.docx
 ~$*.pptx
+
+# ---- Archive (local only, not tracked) ----
+docs/
