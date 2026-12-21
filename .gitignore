@@ -76,3 +76,6 @@ $RECYCLE.BIN/
 
 # ---- Archive (local only, not tracked) ----
 docs/
+
+# ---- DSH 本机配置（提示词、角色预设等，不入 Git）----
+.dsh/
